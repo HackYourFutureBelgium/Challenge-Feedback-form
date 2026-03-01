@@ -1,75 +1,141 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Forms challenge</title>
-    <link href="style.css" rel="stylesheet" />
-    <script defer src="index.js"></script>
-  </head>
-  <body>
-    We want your feedback!
 
-    We're very excited that you visited the little house in the woods,
+<head>
+  <meta charset="utf-8" />
+  <title>Forms challenge</title>
+  <link href="style.css" rel="stylesheet" />
+  <script defer src="index.js"></script>
+</head>
+
+<body>
+  <h1>We want your feedback!</h1>
+
+  <p>
+    We're very excited that you visited the <a href="#">little house in the woods</a>,
     and we want to hear what you thought of it! Please fill in the below
     sections. You don't need to provide your name or contact details, but
-    if you do, we'll enter you into a prize draw where you'll have a chance
+    if you do, we'll enter you into a <a href="#">prize draw</a> where you'll have a chance
     to win prizes.
+  </p>
 
-    --
+  <img src="https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg" alt="" width="1200"
+    height="200" />
+  <form>
+    <fieldset class="form-section">
+      <legend>Facilities</legend>
 
-    Facilities
+      <fieldset>
+        <legend>Was the porridge</legend>
+        <div class="separator">
+          <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+          <label for="porridge-hot">Too hot?</label>
+        </div>
+        <div class="separator">
+          <input type="radio" id="porridge-cold" name="porridge" value="cold">
+          <label for="porridge-cold">Too cold?</label>
+        </div>
+        <div class="separator">
+          <input type="radio" id="porridge-right" name="porridge" value="right">
+          <label for="porridge-right">Just right?</label>
+        </div>
+      </fieldset>
 
-    Was the porridge
-    Too hot?
-    Too cold?
-    Just right?
+      <fieldset>
+        <legend>Were the beds</legend>
+        <div class="separator">
+          <input type="radio" id="beds-hard" name="beds" value="hard" checked>
+          <label for="beds-hard">Too hard?</label>
+        </div>
+        <div class="separator">
+          <input type="radio" id="beds-soft" name="beds" value="soft">
+          <label for="beds-soft">Too soft?</label>
+        </div>
+        <div class="separator">
+          <input type="radio" id="beds-right" name="beds" value="right">
+          <label for="beds-right">Just right?</label>
+        </div>
+      </fieldset>
 
-    Were the beds
-    Too hard?
-    Too soft?
-    Just right?
+      <fieldset>
+        <legend>Describe the chairs (select all you agree with)</legend>
+        <div class="separator">
+          <input type="checkbox" id="chair-comfy" name="chairs" value="comfy">
+          <label for="chair-comfy">Comfy</label>
+        </div>
+        <div class="separator">
+          <input type="checkbox" id="chair-luxurious" name="chairs" value="luxurious">
+          <label for="chair-luxurious">Luxurious</label>
+        </div>
+        <div class="separator">
+          <input type="checkbox" id="chair-hitec" name="chairs" value="hitec">
+          <label for="chair-hitec">Hi tec</label>
+        </div>
+        <div class="separator">
+          <input type="checkbox" id="chair-pretty" name="chairs" value="pretty">
+          <label for="chair-pretty">Pretty</label>
+        </div>
+        <div class="separator">
+          <input type="checkbox" id="chair-majestic" name="chairs" value="majestic">
+          <label for="chair-majestic">Majestic</label>
+        </div>
+      </fieldset>
+    </fieldset>
 
-    Describe the chairs (select all you agree with)
-    Comfy
-    Luxurious
-    Hi tec
-    Pretty
-    Majestic
+    <fieldset class="form-section">
+      <legend>About your hosts</legend>
 
-    --
+      <div class="separator">
+        <label for="favorite-bear">Who's your favorite bear?</label>
+        <select id="favorite-bear" name="favorite-bear">
+          <option value="papa">Papa bear</option>
+          <option value="mama">Mama bear</option>
+          <option value="junior">Junior</option>
+          <option value="dozer">Dozer</option>
+        </select>
+      </div>
 
-    About your hosts
+      <div class="separator">
+        <label for="greeting">Which greeting did you prefer?</label>
+        <select id="greeting" name="greeting">
+          <option value="wave">Wave</option>
+          <option value="friendly">Friendly greeting</option>
+          <option value="growl">Growl</option>
+          <option value="claw">Claw marks in the door</option>
+        </select>
+      </div>
+    </fieldset>
 
-    Who's your favorite bear?
-    Papa bear
-    Mama bear
-    Junior
-    Dozer
+    <fieldset class="form-section">
+      <legend>Any other feedback?</legend>
 
-    Which greeting did you prefer?
-    Wave
-    Friendly greeting
-    Growl
-    Claw marks in the door
+      <div class="separator">
+        <label for="comments">Give us your comments</label><br>
+        <textarea id="comments" name="comments" rows="5" cols="40"></textarea>
+      </div>
+    </fieldset>
 
-    --
+    <fieldset class="form-section">
+      <legend>Your details</legend>
 
-    Any other feedback?
+      <div class="separator">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+      </div>
 
-    Give us your comments
+      <div class="separator">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+      </div>
 
-    --
+      <div class="separator">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone">
+      </div>
+    </fieldset>
 
-    Your details
+    <button type="submit">Submit</button>
+  </form>
+</body>
 
-    Name
-    Email
-    Phone
-
-    --
-
-    Submit
-
-    --
-  </body>
 </html>
