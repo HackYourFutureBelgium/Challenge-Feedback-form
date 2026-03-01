@@ -28,7 +28,7 @@ h2 {
 }
 
 p {
-  color: gray;
+  /* used #333333 for accessability reasons */
   margin: 0.5em 0;
 }
 
@@ -50,14 +50,17 @@ fieldset,
 }
 
 .form-section {
-  margin-bottom: 20px;
-  padding: 20px;
+  margin-bottom: 40px;
 }
 
-img {
-  max-width: 100%;
+.decorative-banner {
+  display: block;
+  margin: 20px auto;
+  width: 100%;
   height: 50px;
-  margin: 20px 0;
+  background-image: url("https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 /* Individual form items */
@@ -97,7 +100,7 @@ button {
   border: 1px solid grey;
   background-color: #dddddd;
   width: 50%;
-  margin: 0 auto;
+  margin: 20px auto;
   display: block;
 }
 
